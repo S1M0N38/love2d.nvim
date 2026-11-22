@@ -17,6 +17,9 @@
 
 ---
 
+> [!WARNING]
+> The instructions in the [LÖVE Cookbook guide](https://love2d.recipes/guides/installation/neovim/) are currently outdated. A [PR](https://github.com/Diminiminim/love-cookbook/pull/102) has been opened but not merged yet. For the time being, follow the installation instructions on this page instead of the Cookbook guide.
+
 > [!IMPORTANT]
 > Version 3.0.0 introduces breaking changes. If you prefer the old API, pin your installation to version `2.*`. See [CHANGELOG.md](https://github.com/S1M0N38/love2d.nvim/blob/main/CHANGELOG.md) for the full list.
 
