@@ -22,7 +22,6 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v3
-        if: env.LUAROCKS_API_KEY != null
       - name: Luarocks Upload
         uses: nvim-neorocks/luarocks-tag-release@v7
         if: env.LUAROCKS_API_KEY != null
@@ -34,3 +33,4 @@ jobs:
           copy_directories: |
             {{ neovim.plugin.dirs }}
             libraries
+          template: .github/rockspec.template

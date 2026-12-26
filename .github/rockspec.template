@@ -1,0 +1,32 @@
+-- Template for the rockspec that .github/workflows/release-luarocks.yml publishes.
+-- It differs from the default of luarocks-tag-release in the source: GitHub's
+-- tag archives leave out git submodules, so the type definitions in libraries/
+-- would be missing. LuaRocks fetches submodules when it clones the repository.
+local modrev = '$modrev'
+local specrev = '$specrev'
+
+rockspec_format = '3.0'
+package = '$package'
+version = modrev .. '-' .. specrev
+
+description = {
+  summary = '$summary',
+  detailed = $detailed_description,
+  labels = $labels,
+  homepage = '$homepage',
+  $license
+}
+
+dependencies = $dependencies
+
+test_dependencies = $test_dependencies
+
+source = {
+  url = 'git+$repo_url',
+  tag = '$git_ref',
+}
+
+build = {
+  type = 'builtin',
+  copy_directories = $copy_directories,
+}
