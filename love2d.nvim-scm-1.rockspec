@@ -20,4 +20,12 @@ source = {
 
 build = {
   type = "builtin",
+  copy_directories = {
+    "after",
+    "compiler",
+    "doc",
+    "libraries",
+    "lsp",
+    "plugin",
+  },
 }
